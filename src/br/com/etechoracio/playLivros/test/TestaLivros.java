@@ -3,9 +3,9 @@ import br.com.etechoracio.playLivros.enums.VersaoEnum;
 
 import java.time.LocalTime;
 
-public class CarrinhoCompras {
+public class TestaLivros {
 
-    static void main(String [] args){
+    public static void main(String [] args){
         Livro primeiroLivro = new Livro();
         primeiroLivro.titulo = "O poder do Hábito";
         primeiroLivro.autor = "Charles Du higg";
@@ -15,5 +15,7 @@ public class CarrinhoCompras {
         primeiroLivro.versao = VersaoEnum.RESUMIDA;
         primeiroLivro.preco = 29.90;
         primeiroLivro.resumo = "Explora como os hábitos funcionam e como podem ser transformados.";
+
+        primeiroLivro.exibir();
     }
 }

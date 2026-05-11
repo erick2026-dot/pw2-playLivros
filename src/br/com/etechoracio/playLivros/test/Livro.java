@@ -12,4 +12,12 @@ public class Livro {
     public String editora;
     public String narrador;
     public VersaoEnum versao;
+
+    public void exibir(){
+        System.out.println("-------------------------------");
+        System.out.println("Título: " + titulo);
+        System.out.println("Autor: " + autor);
+        System.out.println("Narrador: " + narrador);
+        System.out.println("Editora: " + editora);
+    }
 }
