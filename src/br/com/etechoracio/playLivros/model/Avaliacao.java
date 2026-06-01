@@ -4,7 +4,8 @@ import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 
 public class Avaliacao {
-    float estrela;
+    int estrelas;
+    String titulo;
     public String comentario;
     LocalDate data;
     public Usuario usuario;
@@ -19,8 +20,14 @@ public class Avaliacao {
     public void exibir(){
         System.out.println("   ");
         System.out.println(usuario.nome);
-        System.out.println(estrela + "estrelas" + titulo);
+        System.out.println(estrelas + "estrelas" + titulo);
         System.out.println("Avaliado em" + obterDataPorExtenso());
         System.out.println(comentario);
+    }
+
+    public void adicionar(int nota, String titulo, String comentario){
+        this.estrelas = nota;
+        this.titulo = titulo;
+        this.comentario = comentario;
     }
 }

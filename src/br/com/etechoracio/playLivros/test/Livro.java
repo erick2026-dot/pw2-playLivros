@@ -5,6 +5,7 @@ import java.time.LocalDate;
 import java.time.LocalTime;
 
 public class Livro {
+    public LocalDate dataLancamento;
     public String titulo;
     public String autor;
     public LocalTime duracao;
@@ -15,13 +16,12 @@ public class Livro {
     public VersaoEnum versao;
 
     public String obterDisponibilidade(){
-        if(dataLancamento.isAfter(LocalDate.now()));{
+        if(dataLancamento.isAfter(LocalDate.now())){
             return "Em pré-venda";
         }else{
             return "Disponível";
         }
     }
-    resultado = obterDisponibilidade();
 
     public void exibir(){
         System.out.println("-------------------------------");
